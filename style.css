@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #302b63;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Homepage */
+
+.home {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.home h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Main container */
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Sections */
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #302b63;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #302b63;
+    padding-bottom: 8px;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #e8e7f5;
+}
+
+/* Lists */
+
+ul {
+    padding-left: 25px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background-color: #302b63;
+    color: white;
+    padding: 12px 22px;
+    margin: 15px 5px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #49418c;
+}
+
+/* Footer */
+
+footer {
+    background-color: #302b63;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
+    .home {
+        padding: 60px 15px;
+    }
+}
+
+/* Print styling */
+
+@media print {
+    header nav,
+    footer,
+    button {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    section {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}
+/* Dark Mode */
+
+body.dark {
+    background-color: #1e1e2f;
+    color: white;
+}
+
+body.dark section {
+    background-color: #303047;
+    color: white;
+}
+
+body.dark section h2 {
+    color: #d4caff;
+}
+
+body.dark th {
+    background-color: #454563;
+    color: white;
+}
+
+body.dark td {
+    border-color: #555;
+}
